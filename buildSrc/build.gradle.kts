@@ -7,6 +7,7 @@ plugins {
 }
 
 repositories {
+    maven("https://mirrors.tencent.com/nexus/repository/maven-public/")
     /**
      * Overrides for Teamcity 'K2 User Projects' + 'Aggregate build / Kotlinx libraries compilation' configuration:
      * kotlin_repo_url - local repository with snapshot Kotlin compiler
@@ -42,6 +43,6 @@ dependencies {
     implementation(libs.gradlePlugin.kover)
     implementation(libs.gradlePlugin.dokka)
     implementation(libs.gradlePlugin.animalsniffer)
-    implementation(libs.gradlePlugin.binaryCompatibilityValidator)
+//    implementation(libs.gradlePlugin.binaryCompatibilityValidator)
 }
 

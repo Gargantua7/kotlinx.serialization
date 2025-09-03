@@ -17,6 +17,7 @@ plugins {
 }
 
 repositories {
+    maven("https://mirrors.tencent.com/nexus/repository/maven-public/")
     mavenCentral()
     maven("https://cache-redirector.jetbrains.com/maven.pkg.jetbrains.space/kotlin/p/kotlin/dev")
     mavenLocal {

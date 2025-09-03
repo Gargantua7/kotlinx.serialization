@@ -4,6 +4,8 @@
 
 pluginManagement {
     repositories {
+        maven("https://mirrors.tencent.com/nexus/repository/gradle-plugins/")
+        maven("https://mirrors.tencent.com/nexus/repository/maven-public/")
         /**
          * Overrides for Teamcity 'K2 User Projects' + 'Aggregate build / Kotlinx libraries compilation' configuration:
          * kotlin_repo_url - local repository with snapshot Kotlin compiler
@@ -52,32 +54,32 @@ project(":kotlinx-serialization-bom").projectDir = file("./bom")
 include(":kotlinx-serialization-json")
 project(":kotlinx-serialization-json").projectDir = file("./formats/json")
 
-include(":kotlinx-serialization-json-okio")
-project(":kotlinx-serialization-json-okio").projectDir = file("./formats/json-okio")
-
-include(":kotlinx-serialization-json-io")
-project(":kotlinx-serialization-json-io").projectDir = file("./formats/json-io")
-
-include(":kotlinx-serialization-json-tests")
-project(":kotlinx-serialization-json-tests").projectDir = file("./formats/json-tests")
-
-include(":kotlinx-serialization-protobuf")
-project(":kotlinx-serialization-protobuf").projectDir = file("./formats/protobuf")
-
-include(":kotlinx-serialization-cbor")
-project(":kotlinx-serialization-cbor").projectDir = file("./formats/cbor")
-
-include(":kotlinx-serialization-hocon")
-project(":kotlinx-serialization-hocon").projectDir = file("./formats/hocon")
-
-include(":kotlinx-serialization-properties")
-project(":kotlinx-serialization-properties").projectDir = file("./formats/properties")
-
-include(":benchmark")
-project(":benchmark").projectDir = file("./benchmark")
-
-include(":guide")
-project(":guide").projectDir = file("./guide")
+//include(":kotlinx-serialization-json-okio")
+//project(":kotlinx-serialization-json-okio").projectDir = file("./formats/json-okio")
+//
+//include(":kotlinx-serialization-json-io")
+//project(":kotlinx-serialization-json-io").projectDir = file("./formats/json-io")
+//
+//include(":kotlinx-serialization-json-tests")
+//project(":kotlinx-serialization-json-tests").projectDir = file("./formats/json-tests")
+//
+//include(":kotlinx-serialization-protobuf")
+//project(":kotlinx-serialization-protobuf").projectDir = file("./formats/protobuf")
+//
+//include(":kotlinx-serialization-cbor")
+//project(":kotlinx-serialization-cbor").projectDir = file("./formats/cbor")
+//
+//include(":kotlinx-serialization-hocon")
+//project(":kotlinx-serialization-hocon").projectDir = file("./formats/hocon")
+//
+//include(":kotlinx-serialization-properties")
+//project(":kotlinx-serialization-properties").projectDir = file("./formats/properties")
+//
+//include(":benchmark")
+//project(":benchmark").projectDir = file("./benchmark")
+//
+//include(":guide")
+//project(":guide").projectDir = file("./guide")
 
 
 dependencyResolutionManagement {

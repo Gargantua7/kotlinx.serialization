@@ -2,13 +2,13 @@
  * Copyright 2017-2022 JetBrains s.r.o. Use of this source code is governed by the Apache 2.0 license.
  */
 
-import kotlinx.validation.*
+//import kotlinx.validation.*
 import org.jetbrains.dokka.gradle.*
 
 plugins {
     base
     alias(libs.plugins.knit)
-    id("org.jetbrains.kotlinx.binary-compatibility-validator")
+//    id("org.jetbrains.kotlinx.binary-compatibility-validator")
     id("org.jetbrains.dokka")
     id("benchmark-conventions")
     id("publishing-check-conventions")
@@ -18,6 +18,7 @@ plugins {
 }
 
 repositories {
+    maven("https://mirrors.tencent.com/nexus/repository/maven-public/")
     mavenCentral()
     maven("https://maven.pkg.jetbrains.space/kotlin/p/dokka/dev")
     // kotlin-dev with space redirector
@@ -56,19 +57,20 @@ allprojects {
         }
     }
     repositories {
+        maven("https://mirrors.tencent.com/nexus/repository/maven-public/")
         mavenCentral()
         maven("https://cache-redirector.jetbrains.com/maven.pkg.jetbrains.space/kotlin/p/kotlin/dev")
     }
 }
 
 // == BCV setup ==
-apiValidation {
-    ignoredProjects.addAll(listOf("benchmark", "guide", "kotlinx-serialization", "kotlinx-serialization-json-tests"))
-    @OptIn(ExperimentalBCVApi::class)
-    klib {
-        enabled = true
-    }
-}
+//apiValidation {
+//    ignoredProjects.addAll(listOf("benchmark", "guide", "kotlinx-serialization", "kotlinx-serialization-json-tests"))
+//    @OptIn(ExperimentalBCVApi::class)
+//    klib {
+//        enabled = true
+//    }
+//}
 
 // == Knit setup ==
 

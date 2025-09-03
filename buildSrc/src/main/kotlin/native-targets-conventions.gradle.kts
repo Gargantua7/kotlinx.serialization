@@ -15,6 +15,8 @@ kotlin {
 
     }
 
+    ohosArm64()
+
     // According to https://kotlinlang.org/docs/native-target-support.html
     // Tier 1
     macosX64()

@@ -15,6 +15,8 @@ pluginManagement {
     }
 
     repositories {
+        maven("https://mirrors.tencent.com/nexus/repository/gradle-plugins/")
+        maven("https://mirrors.tencent.com/nexus/repository/maven-public/")
         mavenCentral()
         maven("https://plugins.gradle.org/m2/")
         maven("https://cache-redirector.jetbrains.com/maven.pkg.jetbrains.space/kotlin/p/kotlin/dev")
